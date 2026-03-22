@@ -15,7 +15,7 @@ This is a simple command-line based Student Management System built using Python
 1. Download the file
 2. Open terminal
 3. Run:
-   python student.py
+   python Student.py
 
 ## Author
 Ajay Gupta
